@@ -1,0 +1,10 @@
+venv/
+test_env/
+__pycache__/
+*.pyc
+.env
+output/
+assets/*.mp4
+assets/*.mp3
+*.log
+.DS_Store
